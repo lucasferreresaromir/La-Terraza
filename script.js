@@ -1,4 +1,3 @@
-
 // CARTA DEL RESTAURANTE
 
 const menu = {
@@ -169,7 +168,7 @@ const localToday = new Date(
 dateInput.min = localToday;
 
 
-// SOLICITUD DE RESERVA POR WHATSAPP
+// SOLICITUD DE RESERVA POR WHATSAPP (DEMO RESTAURANTE - NÚMERO FICTICIO)
 
 const reservationForm = document.getElementById("reservationForm");
 
@@ -187,7 +186,7 @@ reservationForm.addEventListener("submit", function(event) {
         return;
     }
 
-    const phone = "34600000000";
+    const demoPhone = "34600000000";
 
     const message =
         "Hola, quiero solicitar una reserva en La Terraza.\n\n" +
@@ -197,9 +196,32 @@ reservationForm.addEventListener("submit", function(event) {
         "Personas: " + people;
 
     const url =
-        "https://wa.me/" + phone +
+        "https://wa.me/" + demoPhone +
         "?text=" + encodeURIComponent(message);
 
     window.open(url, "_blank", "noopener,noreferrer");
 
 });
+
+
+// CONTACTO COMERCIAL POR WHATSAPP (TU NÚMERO REAL)
+
+const hireWebBtn = document.getElementById("hireWebBtn");
+
+if (hireWebBtn) {
+    hireWebBtn.addEventListener("click", function() {
+
+        // SUSTITUYE 34TUNUMERO POR TU TELÉFONO REAL (EJEMPLO: "34612345678")
+        const myPhone = "34653979276";
+
+        const message =
+            "Hola Lucas, he visto tu web de demostración (La Terraza) y me gustaría pedir información para hacer una página web para mi negocio.";
+
+        const url =
+            "https://wa.me/" + myPhone +
+            "?text=" + encodeURIComponent(message);
+
+        window.open(url, "_blank", "noopener,noreferrer");
+
+    });
+}

@@ -1,4 +1,3 @@
-
 :root {
     --green: #203b30;
     --dark: #17271f;
@@ -64,6 +63,31 @@ h2 em {
     font-weight: 400;
 }
 
+/* DEMO BANNER */
+
+.demo-banner {
+    background: var(--gold);
+    color: var(--dark);
+    text-align: center;
+    padding: 9px 15px;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.demo-banner a {
+    color: var(--dark);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.demo-banner a:hover {
+    opacity: 0.8;
+}
+
 /* HEADER */
 
 .header {
@@ -95,7 +119,7 @@ h2 em {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 26px;
 }
 
 .nav-links a {
@@ -107,6 +131,11 @@ h2 em {
 
 .nav-links a:hover {
     color: var(--gold);
+}
+
+.nav-links .nav-promo {
+    color: var(--gold);
+    font-weight: 600;
 }
 
 .nav-links .nav-button {
@@ -459,6 +488,7 @@ h2 em {
 .full-button {
     width: 100%;
     border: none;
+    text-align: center;
 }
 
 .form-note {
@@ -489,10 +519,99 @@ h2 em {
     line-height: 1.8;
 }
 
+/* PORTFOLIO / SERVICIOS WEB */
+
+.portfolio-section {
+    background: var(--green);
+    color: white;
+    padding: 100px 0;
+    border-top: 3px solid var(--gold);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.portfolio-info h2 {
+    color: white;
+    font-size: clamp(32px, 4vw, 50px);
+    margin-bottom: 25px;
+}
+
+.portfolio-info p {
+    color: #d5ddd6;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.portfolio-info strong {
+    color: white;
+}
+
+.portfolio-card {
+    background: var(--dark);
+    padding: 40px;
+    border: 1px solid rgba(198, 161, 106, 0.35);
+}
+
+.price-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+}
+
+.price-label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.price-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    color: white;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.price-amount span {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #bbc4bc;
+}
+
+.service-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.service-list li {
+    color: #e6ece7;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.portfolio-note {
+    font-size: 12px;
+    color: #bbc4bc;
+    line-height: 1.6;
+    margin-top: 15px;
+    text-align: center;
+}
+
 /* FOOTER */
 
 .footer {
-    background: var(--dark);
+    background: #101c16;
     color: white;
     padding: 55px 0;
     text-align: center;
@@ -501,7 +620,7 @@ h2 em {
 .footer-content p {
     color: #bbc4bc;
     font-size: 12px;
-    margin-top: 18px;
+    margin-top: 14px;
 }
 
 /* RESPONSIVE */
@@ -517,7 +636,8 @@ h2 em {
     }
 
     .about,
-    .reservation-content {
+    .reservation-content,
+    .portfolio-grid {
         gap: 45px;
     }
 
@@ -526,7 +646,7 @@ h2 em {
     }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 780px) {
 
     .navbar {
         min-height: 72px;
@@ -566,7 +686,8 @@ h2 em {
     }
 
     .about,
-    .reservation-content {
+    .reservation-content,
+    .portfolio-grid {
         grid-template-columns: 1fr;
     }
 
@@ -576,6 +697,10 @@ h2 em {
 
     .about-image img {
         height: 380px;
+    }
+
+    .portfolio-card {
+        padding: 30px 22px;
     }
 
     .feature-grid {
